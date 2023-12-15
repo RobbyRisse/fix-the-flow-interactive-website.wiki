@@ -4,5 +4,5 @@ Op de website moet de gebruiker de like functie kunnen gebruiken, het moet duide
 ## 2. Scenario 
 Iemand uit de wijk Amsterdam-West is op zoek naar een potentiele fotograaf uit de buurt, hij/zij gaat alle fotografen langs en geeft het aanbod een like zodat ze die niet vergeet. 
 ## 3. Proef-Test Scenario 
-## 4.Test met Gebruikers
+## 4. Test met Gebruikers
 ## 5. 
