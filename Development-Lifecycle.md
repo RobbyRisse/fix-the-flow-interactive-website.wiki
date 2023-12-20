@@ -31,6 +31,8 @@ Accessibility, Performance, User testing
 ###  Zero-State
 [Feedback voor Sammy](https://github.com/SamaraFellaDina/fix-the-flow-interactive-website)
 [Feedback van Sammy](https://github.com/RobbyRisse/fix-the-flow-interactive-website/issues/4)
+
+
 Tweede jaars feedback: 
 Geef de "Meld je Aan" een wegbewijzing in de nav-bar. als je op de like knop drukt zorg ervoor dat het je naar de aanmeld pagina stuurt.
 Zorg dat het duidelijk is waar de gebruiker heen wil op de website, maak duidelijk dat het gaat om een buurtinitatief van de Hallen. 
