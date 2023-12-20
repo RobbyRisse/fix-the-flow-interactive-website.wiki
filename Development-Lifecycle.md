@@ -28,6 +28,6 @@ Ik heb alle aanpassingen gepushed naar mijn main branch in github.
 ## 5. Testen
 Accessibility, Performance, User testing
 
-Tweedejaars Feedback over de Zero State:
-
+###  Zero-State
+Tweede jaars feedback: 
 Geef de "Meld je Aan" een wegbewijzing in de nav-bar. als je op de like knop drukt zorg ervoor dat het je naar de aanmeld pagina stuurt.
