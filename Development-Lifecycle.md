@@ -31,3 +31,5 @@ Accessibility, Performance, User testing
 ###  Zero-State
 Tweede jaars feedback: 
 Geef de "Meld je Aan" een wegbewijzing in de nav-bar. als je op de like knop drukt zorg ervoor dat het je naar de aanmeld pagina stuurt.
+Zorg dat het duidelijk is waar de gebruiker heen wil op de website, maak duidelijk dat het gaat om een buurtinitatief van de Hallen. 
+Voeg bijvoorbeeld een logo toe van De Hallen. Maak het contrast tussen de background image en de home content duidelijker. 
