@@ -19,6 +19,9 @@ Ook wil ik een like en scrollfunctie in het menu, zodat de gebruiker makkelijk d
 ## 2. Ontwerpen
 Het Design idee was om de pagina en het buurtplaats menu minimalistisch te houden en om het makkelijk te houden voor de gebruiker. functionaliteit is belangrijker dan esthetische bedoelingen.
 
+![image_67125249](https://github.com/RobbyRisse/fix-the-flow-interactive-website/assets/73262434/e59fb158-830d-4ecd-84e9-38eff04322bb)
+
+
 ## 3. Bouwen
 
 
